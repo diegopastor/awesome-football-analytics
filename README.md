@@ -70,6 +70,7 @@ or a `Comment` are also welcome.
 | ☆ | Name | Comments |
 | --- | --- | --- |
 | ☆☆☆ |[football-data.org](https://www.football-data.org)| Free API with seasons, fixtures, teams and more |
+| ☆☆☆ |[PitchAPI](https://pitchapi.dev)| Free tier with no card: 77 leagues, shot-level xG and pass networks |
 
 ## Blogs
 
