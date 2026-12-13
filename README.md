@@ -70,6 +70,7 @@ or a `Comment` are also welcome.
 | ☆ | Name | Comments |
 | --- | --- | --- |
 | ☆☆☆ |[football-data.org](https://www.football-data.org)| Free API with seasons, fixtures, teams and more |
+|☆☆☆|[Footalytics API](https://footalytics.farvor.com/mcp)|Football match prediction probabilities via API and MCP server, backed by a public graded accuracy ledger|
 
 ## Blogs
 
