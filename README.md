@@ -70,6 +70,7 @@ or a `Comment` are also welcome.
 | ☆ | Name | Comments |
 | --- | --- | --- |
 | ☆☆☆ |[football-data.org](https://www.football-data.org)| Free API with seasons, fixtures, teams and more |
+| ☆☆☆ |[GoalPrior](https://goalprior.com)| Keyless OpenAPI 3.0 & MCP engine for football match probabilities, expected goals (λ), and IPF team ratings from 625,028 historical scores (1995–2026) |
 
 ## Blogs
 
@@ -125,6 +126,7 @@ or a `Comment` are also welcome.
 | ★★☆ |[codeball](https://github.com/metrica-sports/codeball)| Methods for working with tracking and event data |
 | ★★☆ |[Socplot](https://github.com/ArqamFC/socplot)| A python3 package that helps you visualize football data |
 | ★★☆ |[soccerAnimate](https://github.com/Dato-Futbol/soccerAnimate)| "An R package to create 2D animations of soccer tracking data" |
+| ☆☆☆ |[GoalPrior What-If Sandbox & Shin Solver](https://goalprior.com/#tab=sandbox)| Browser-native cross-league 16×16 Dixon-Coles matchup simulator, global club/national IPF rankings, and stateless Shin (1993) solver |
 
 ## Courses
 
