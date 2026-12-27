@@ -71,6 +71,8 @@ or a `Comment` are also welcome.
 | --- | --- | --- |
 | ☆☆☆ |[football-data.org](https://www.football-data.org)| Free API with seasons, fixtures, teams and more |
 
+| ☆☆☆ |[OPUAS](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_awesome_football_analytics)| Football data API: live win probability, shot-level xG, pass networks for 10 competitions. Free tier 1,000 requests/day |
+
 ## Blogs
 
 | ☆ | Name | Comments |
