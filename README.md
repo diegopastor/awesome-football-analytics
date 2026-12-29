@@ -84,6 +84,7 @@ or a `Comment` are also welcome.
 | ☆☆☆ |[Eoin Obrien](https://eoin-obrien.com)| Pending Review |
 | ☆☆☆ |[Mark's Notebook](https://marksnotebook.substack.com)| Pending Review |
 | ☆☆☆ |[One nil](https://onenil.medium.com)| Pending Review |
+| ☆☆☆ | [OddsFactory AI Research](https://oddsfactoryai.com/research) | Open football research: odds calibration across 20,195 matches, xG luck, home advantage, corners and accumulator margin. |
 
 ### Highlighted-Blog-Posts
 
