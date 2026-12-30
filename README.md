@@ -125,6 +125,7 @@ or a `Comment` are also welcome.
 | ★★☆ |[codeball](https://github.com/metrica-sports/codeball)| Methods for working with tracking and event data |
 | ★★☆ |[Socplot](https://github.com/ArqamFC/socplot)| A python3 package that helps you visualize football data |
 | ★★☆ |[soccerAnimate](https://github.com/Dato-Futbol/soccerAnimate)| "An R package to create 2D animations of soccer tracking data" |
+| ☆☆☆ | [Football Data Picks](https://footballdatapicks.com/en/tools/) | Free football data site in six languages with a corners probability calculator (Poisson, quarter-line settlement) and referee yellow-card tables for 12 leagues |
 
 ## Courses
 
